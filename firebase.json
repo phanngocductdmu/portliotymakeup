@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ty-makeup",
+          "appId": "1:365453936537:android:256a0dfe6f2d5e69e27508",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ty-makeup",
+          "configurations": {
+            "android": "1:365453936537:android:256a0dfe6f2d5e69e27508",
+            "ios": "1:365453936537:ios:f835ddf0bc5c8cf7e27508",
+            "macos": "1:365453936537:ios:f835ddf0bc5c8cf7e27508",
+            "web": "1:365453936537:web:70883345bd63379de27508",
+            "windows": "1:365453936537:web:511b120bfe8e2f87e27508"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Ty Make Up Academy">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpg" href="anhdaidien.jpg"/>
+
+  <title>Ty Make Up Academy</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- 🔥 Firebase SDK -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+    import { getAuth } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
+
+    const firebaseConfig = {
+       apiKey: 'AIzaSyCpba4RbZJeuPxruLQP3NPsMYd1VYY_O7o',
+    appId: '1:365453936537:web:70883345bd63379de27508',
+    messagingSenderId: '365453936537',
+    projectId: 'ty-makeup',
+    authDomain: 'ty-makeup.firebaseapp.com',
+    storageBucket: 'ty-makeup.firebasestorage.app',
+    measurementId: 'G-G0W8X3RCDJ',
+    };
+
+    // Khởi tạo Firebase App
+    const app = initializeApp(firebaseConfig);
+
+    // Khởi tạo Auth (chủ yếu để hỗ trợ login popup trong Web)
+    const auth = getAuth(app);
+
+    // Cho Flutter web sử dụng biến này
+    window.flutterFirebaseConfig = firebaseConfig;
+  </script>
+</head>
+<body>
+<script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
